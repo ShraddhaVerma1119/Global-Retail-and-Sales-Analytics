@@ -52,7 +52,7 @@ This project transforms raw multi-year retail transaction data into a 4-page int
 > *Tip: Upload your dashboard screenshots inside a `screenshots/` folder in this repository so GitHub renders them automatically below.*
 
 ### 1. Executive Summary
-![Executive Dashboard](screenshots/pg1-Executive sc)
+![Executive Dashboard](screenshots/C:\Users\admin\OneDrive\Desktop\Debugshala\Excel\pg4-Executive sc)
 
 ### 2. Product Analysis
 ![Products Dashboard](screenshots/pg2-Products)
